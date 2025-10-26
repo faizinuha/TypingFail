@@ -1,0 +1,59 @@
+{
+  "id": {
+    "intro_messages": [
+      "Selamat datang, Operator. Bersiaplah untuk sinkronisasi...",
+      "Sistem diinisialisasi. Koneksi terhubung.",
+      "Peringatan: Terdeteksi multiple operator. Tetap sinkron."
+    ],
+    "game_texts": [
+      "Kegelapan akan melahap mereka yang ragu.",
+      "Waktu adalah konstruksi yang tak bisa kita hindari.",
+      "Setiap ketikan membawamu lebih dekat pada keselamatan.",
+      "Sinkronisasi adalah kunci untuk bertahan hidup.",
+      "Sistem menuntut kesempurnaan.",
+      "Di dalam kekosongan ini, hanya akurasi yang penting.",
+      "Mengetik atau tereliminasi dari protokol.",
+      "Jari-jarimu adalah pertahanan terakhir.",
+      "Realitas tunduk pada kehendak mesin.",
+      "Kode harus mengalir tanpa gangguan."
+    ]
+  },
+  "en": {
+    "intro_messages": [
+      "Welcome, Operator. Prepare for synchronization...",
+      "System initialized. Connection established.",
+      "Warning: Multiple operators detected. Stay in sync."
+    ],
+    "game_texts": [
+      "The darkness consumes all who falter.",
+      "Time is a construct we cannot escape.",
+      "Every keystroke brings you closer to salvation.",
+      "Synchronization is key to survival.",
+      "The system demands perfection.",
+      "In this void, only accuracy matters.",
+      "Type or be eliminated from the protocol.",
+      "Your fingers are the last line of defense.",
+      "Reality bends to the will of the machine.",
+      "The code must flow without interruption."
+    ]
+  },
+  "jp": {
+    "intro_messages": [
+      "ようこそ、オペレーター。同期の準備をしてください...",
+      "システム初期化完了。接続確立。",
+      "警告：複数のオペレーターを検出。同期を維持せよ。"
+    ],
+    "game_texts": [
+      "闇は迷う者をすべて飲み込む。",
+      "時は私たちが逃れられない構造体。",
+      "一打一打が救済への近道。",
+      "同期は生存の鍵。",
+      "システムは完璧を要求する。",
+      "この虚空で重要なのは精度のみ。",
+      "タイプするか、プロトコルから除外されるか。",
+      "あなたの指が最後の防衛線。",
+      "現実は機械の意志に従う。",
+      "コードは途切れることなく流れなければならない。"
+    ]
+  }
+}

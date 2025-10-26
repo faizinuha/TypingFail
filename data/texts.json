@@ -1,0 +1,30 @@
+{
+  "intro_messages": [
+    "Selamat datang, Operator. Bersiaplah untuk sinkronisasi...",
+    "Sistem diinisialisasi. Koneksi terhubung.",
+    "Peringatan: Terdeteksi multiple operator. Tetap sinkron."
+  ],
+  "game_texts": [
+    "Kegelapan akan melahap mereka yang ragu.",
+    "Waktu adalah konstruksi yang tak bisa kita hindari.",
+    "Setiap ketikan membawamu lebih dekat pada keselamatan.",
+    "Sinkronisasi adalah kunci untuk bertahan hidup.",
+    "Sistem menuntut kesempurnaan.",
+    "Di dalam kekosongan ini, hanya akurasi yang penting.",
+    "Mengetik atau tereliminasi dari protokol.",
+    "Jari-jarimu adalah pertahanan terakhir.",
+    "Realitas tunduk pada kehendak mesin.",
+    "Kode harus mengalir tanpa gangguan."
+  ],
+  "error_messages": [
+    "PERINGATAN: Desinkronisasi terdeteksi",
+    "KRITIS: Pola tidak cocok",
+    "WASPADA: Performa operator menurun",
+    "ERROR: Fabric realitas tidak stabil"
+  ],
+  "death_messages": [
+    "Koneksi terputus. Operator hilang.",
+    "Error fatal: Elemen manusia terhapus.",
+    "Pembersihan sistem selesai. Menginisialisasi operator berikutnya."
+  ]
+}
