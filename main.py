@@ -19,7 +19,7 @@ class TypeFall:
         self.clock = pygame.time.Clock()
 
         self.settings = Settings()
-        self.game = Game()
+        self.game = Game(self.settings)
         self.ui = UI()
         self.audio = AudioManager()
         self.keyboard = KeyboardSprites()
@@ -91,6 +91,8 @@ class TypeFall:
             langs = list(LANGUAGES.keys())
             idx = (langs.index(self.settings.get_language()) + direction) % len(langs)
             self.settings.update_setting("language", langs[idx])
+            # Reload text bucket so new games use the selected language.
+            self.game.refresh_language()
         elif self.selected_settings_item == 1:
             sounds = list(TYPING_SOUNDS.keys())
             idx = (sounds.index(self.settings.get_keyboard_sound()) + direction) % len(sounds)
@@ -156,8 +158,9 @@ class TypeFall:
                 )
                 
             elif self.current_scene == SCENE_GAME:
-                # Update game state
-                if self.game.update():
+                # Update game state with real elapsed frame time (seconds).
+                dt = self.clock.get_time() / 1000.0 or 1.0 / FPS
+                if self.game.update(dt):
                     self.current_scene = SCENE_END
                 
                 # Draw game UI
