@@ -24,11 +24,11 @@ class KeyboardSprites:
         self.cut_extra_sprites()
         
     def cut_letter_sprites(self):
-        # Grid layout untuk letters keyboard (8x5)
+        # Grid layout untuk letters keyboard (10 kolom x 3 baris)
         letters = [
             'QWERTYUIOP',
             'ASDFGHJKL;',
-            'ZXCVBNM,.]'
+            'ZXCVBNM,./',
         ]
         
         for row, letter_row in enumerate(letters):
@@ -66,7 +66,7 @@ class KeyboardSprites:
         rows = [
             'QWERTYUIOP',
             'ASDFGHJKL;',
-            'ZXCVBNM,.]'
+            'ZXCVBNM,./',
         ]
         
         for row_idx, row in enumerate(rows):

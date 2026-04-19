@@ -62,18 +62,25 @@ class Game:
         if not self.current_text:
             self.start_new_stage()
             return True
-            
-        if len(self.typed_text) < len(self.current_text):
-            current_pos = len(self.typed_text)
-            expected_char = self.current_text[current_pos]
-            
+
+        if len(self.typed_text) >= len(self.current_text):
+            return False
+
+        current_pos = len(self.typed_text)
+        expected_char = self.current_text[current_pos]
+
+        if typed_char == expected_char:
             self.typed_text += typed_char
-            
-            # Check for typing error
-            if typed_char != expected_char:
-                self.errors += 1
-                self.take_damage(TYPING_PENALTY)
-                return False
+            return True
+
+        # Wrong key: don't advance the cursor, just count the error.
+        self.errors += 1
+        self.take_damage(TYPING_PENALTY)
+        return False
+
+    def handle_backspace(self):
+        if self.typed_text:
+            self.typed_text = self.typed_text[:-1]
             return True
         return False
     

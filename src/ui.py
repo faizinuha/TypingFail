@@ -57,24 +57,29 @@ class UI:
             
         return rects
         
-    def draw_settings(self, surface, settings):
+    def draw_settings(self, surface, settings, selected_index=0):
         title_pos = (50, 50)
         self.draw_text(surface, "PENGATURAN", GREEN, title_pos, False)
-        
+
+        hint = "Enter/<-/->: ubah  |  Esc: kembali"
+        self.draw_text(surface, hint, DARK_GRAY, (50, 100), False)
+
         y_pos = WINDOW_HEIGHT // 3
         options = [
-            f"Bahasa: {LANGUAGES[settings.get_language()]}",
+            f"Bahasa: {LANGUAGES.get(settings.get_language(), settings.get_language())}",
             f"Suara Keyboard: {settings.get_keyboard_sound().title()}",
             f"Batas Waktu: {settings.get_time_limit()} detik",
-            "Kembali"
+            "Kembali",
         ]
         rects = []
-        
+
         for i, text in enumerate(options):
+            display_text = f"-> {text}" if i == selected_index else text
+            color = GREEN if i == selected_index else WHITE
             pos = (100, y_pos + i * 60)
-            rect = self.draw_text(surface, text, WHITE, pos, False)
+            rect = self.draw_text(surface, display_text, color, pos, False)
             rects.append(rect)
-            
+
         return rects
     
     def draw_game_over(self, surface, stats):

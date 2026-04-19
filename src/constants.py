@@ -64,4 +64,5 @@ KEYBOARD_BASE_Y = 350  # Akan muncul di bawah area mengetik
 # Scene States
 SCENE_MENU = "menu"
 SCENE_GAME = "game"
+SCENE_SETTINGS = "settings"
 SCENE_END = "end"
